@@ -1,3 +1,2 @@
-akash departement:cse
 Student Name: Arjun, Department: CSE
 Student Name: Akash, Department: CSE
